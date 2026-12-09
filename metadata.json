@@ -1,0 +1,6 @@
+{
+  "name": "ESSENS Kyrgyzstan",
+  "description": "Интернет-магазин парфюмерии, косметики и товаров для здоровья ESSENS в Кыргызстане. Оригинальная продукция с 20% аромамасел, цены в сомах, доставка по Бишкеку и регионам.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
